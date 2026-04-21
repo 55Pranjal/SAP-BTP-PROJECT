@@ -1,0 +1,154 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+    font-family: '72', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f0f4ff;
+    min-height: 100vh;
+    padding: 24px;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 16px rgba(0,112,242,0.10);
+    overflow: hidden;
+}
+
+header {
+    background: linear-gradient(135deg, #0070f2 0%, #0040b0 100%);
+    color: white;
+    padding: 32px;
+    text-align: center;
+}
+
+header h1 { font-size: 2rem; margin-bottom: 6px; letter-spacing: 0.5px; }
+header p { font-size: 0.95rem; opacity: 0.85; }
+
+.search-section {
+    padding: 16px 30px;
+    background: #f7f9ff;
+    border-bottom: 1px solid #e0e8ff;
+}
+
+.search-section input {
+    width: 100%;
+    padding: 10px 14px;
+    border: 1px solid #b0c8f5;
+    border-radius: 6px;
+    font-size: 1rem;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+.search-section input:focus { border-color: #0070f2; }
+
+.form-section {
+    padding: 28px 30px;
+    background: #f7f9ff;
+    border-bottom: 1px solid #e0e8ff;
+}
+
+.form-section h2 { color: #0040b0; margin-bottom: 18px; font-size: 1.2rem; }
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+.form-group { margin-bottom: 16px; }
+
+.form-group label {
+    display: block;
+    margin-bottom: 6px;
+    color: #333;
+    font-weight: 500;
+    font-size: 0.92rem;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #c5d5f5;
+    border-radius: 6px;
+    font-size: 1rem;
+    transition: border-color 0.2s;
+}
+
+.form-group input:focus { outline: none; border-color: #0070f2; }
+
+.form-buttons { display: flex; gap: 10px; margin-top: 8px; }
+
+.btn {
+    padding: 10px 22px;
+    border: none;
+    border-radius: 6px;
+    font-size: 0.95rem;
+    cursor: pointer;
+    font-weight: 500;
+    transition: background 0.2s;
+}
+
+.btn-primary { background: #0070f2; color: white; }
+.btn-primary:hover { background: #0058c7; }
+.btn-secondary { background: #6c757d; color: white; }
+.btn-secondary:hover { background: #5a6268; }
+.btn-edit { background: #f39c12; color: white; padding: 6px 12px; font-size: 0.82rem; border-radius: 4px; }
+.btn-edit:hover { background: #e67e22; }
+.btn-delete { background: #e74c3c; color: white; padding: 6px 12px; font-size: 0.82rem; border-radius: 4px; }
+.btn-delete:hover { background: #c0392b; }
+
+.table-section { padding: 28px 30px; }
+
+.table-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+}
+
+.table-header h2 { color: #0040b0; font-size: 1.2rem; }
+.stats { color: #0070f2; font-weight: 500; font-size: 0.95rem; }
+
+.table-container {
+    overflow-x: auto;
+    border: 1px solid #d0ddf5;
+    border-radius: 6px;
+}
+
+table { width: 100%; border-collapse: collapse; background: white; }
+thead { background: linear-gradient(90deg, #0070f2, #0040b0); color: white; }
+
+th, td { padding: 12px 14px; text-align: left; border-bottom: 1px solid #e8eef8; font-size: 0.93rem; }
+th { font-weight: 500; font-size: 0.88rem; letter-spacing: 0.3px; }
+
+tbody tr:hover { background-color: #f0f6ff; }
+tbody tr:last-child td { border-bottom: none; }
+
+.actions { display: flex; gap: 8px; }
+
+.no-data { text-align: center; padding: 40px 20px; color: #6c757d; background: #f7f9ff; }
+.loading { text-align: center; padding: 16px; color: #0070f2; }
+.error { background: #fde8e8; color: #c0392b; padding: 12px 16px; border-radius: 6px; margin: 16px 30px; border-left: 4px solid #e74c3c; }
+.success { background: #e6f9f0; color: #1a7a4a; padding: 12px 16px; border-radius: 6px; margin: 16px 30px; border-left: 4px solid #27ae60; }
+
+footer {
+    background: #f0f4ff;
+    border-top: 1px solid #d0ddf5;
+    text-align: center;
+    padding: 14px;
+    color: #0040b0;
+    font-size: 0.88rem;
+    font-weight: 500;
+}
+
+@media (max-width: 768px) {
+    body { padding: 10px; }
+    .form-row { grid-template-columns: 1fr; }
+    .table-header { flex-direction: column; align-items: flex-start; gap: 8px; }
+    .form-buttons { flex-direction: column; }
+    .actions { flex-direction: column; }
+    th, td { padding: 8px 10px; }
+}
